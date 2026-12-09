@@ -1136,6 +1136,42 @@
       "channel": "Toro y Moi",
       "checked_on": "2026-11-23",
       "verification": "Watch-page metadata returned the matching recording and playability status OK."
+    },
+    {
+      "review": "Lush_Spooky_2026-12-09.md",
+      "artist": "Lush",
+      "album": "Spooky",
+      "track": "Tiny Smiles",
+      "search_url": "https://www.youtube.com/results?search_query=Lush%20Spooky%20Tiny%20Smiles",
+      "url": "https://www.youtube.com/watch?v=HmWuJkaCF9A",
+      "video_title": "Lush - Tiny Smiles  [2023 Remaster] (Official Visualiser)",
+      "channel": "4AD",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official 4AD channel."
+    },
+    {
+      "review": "Lush_Spooky_2026-12-09.md",
+      "artist": "Lush",
+      "album": "Spooky",
+      "track": "Untogether",
+      "search_url": "https://www.youtube.com/results?search_query=Lush%20Spooky%20Untogether",
+      "url": "https://www.youtube.com/watch?v=kPFWdSP3P34",
+      "video_title": "Lush - Untogether  [2023 Remaster] (Official Visualiser)",
+      "channel": "4AD",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official 4AD channel."
+    },
+    {
+      "review": "Lush_Spooky_2026-12-09.md",
+      "artist": "Lush",
+      "album": "Spooky",
+      "track": "Monochrome",
+      "search_url": "https://www.youtube.com/results?search_query=Lush%20Spooky%20Monochrome",
+      "url": "https://www.youtube.com/watch?v=PaRAtCzkvuo",
+      "video_title": "Lush - Monochrome  [2023 Remaster] (Official Visualiser)",
+      "channel": "4AD",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official 4AD channel."
     }
   ]
 }
