@@ -770,6 +770,25 @@
       "reviewed_on": "2026-11-23",
       "date_source": "Filename suffix",
       "genre_source": "https://music.apple.com/us/album/unusua/6823370459 (Instrumental); review text (Ambient)"
+    },
+    {
+      "review": "Lush_Spooky_2026-12-09.md",
+      "artist": "Lush",
+      "album": "Spooky",
+      "source": "https://music.apple.com/us/album/spooky/311187779",
+      "catalog_genres": [
+        "Alternative",
+        "Rock",
+        "Adult Alternative",
+        "Indie Rock"
+      ],
+      "genres": [
+        "Shoegaze",
+        "Indie Rock"
+      ],
+      "reviewed_on": "2026-12-09",
+      "date_source": "Filename suffix",
+      "genre_source": "https://music.apple.com/us/album/spooky/311187779 (Indie Rock); review text (Shoegaze)"
     }
   ]
 }

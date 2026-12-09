@@ -638,6 +638,19 @@
       "width": 1000,
       "height": 1000,
       "bytes": 508759
+    },
+    {
+      "review": "Lush_Spooky_2026-12-09.md",
+      "artist": "Lush",
+      "title": "Spooky",
+      "matched_artist": "Lush",
+      "matched_title": "Spooky",
+      "source": "https://music.apple.com/us/album/spooky/311187779",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/72/31/c97231e4-d039-1353-e15d-8c32593a0d7d/652637200287.png/1000x1000bb.jpg",
+      "filename": "lush-spooky.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 276803
     }
   ]
 }
