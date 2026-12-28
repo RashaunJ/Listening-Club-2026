@@ -651,6 +651,32 @@
       "width": 1000,
       "height": 1000,
       "bytes": 276803
+    },
+    {
+      "review": "Genesis Owusu_REDSTAR WU & THE WORLDWIDE SCOURGE_2026-12-28.md",
+      "artist": "Genesis Owusu",
+      "title": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "matched_artist": "Genesis Owusu",
+      "matched_title": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "source": "https://music.apple.com/us/album/redstar-wu-the-worldwide-scourge/1887196431",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/6e/cf/316ecf81-83aa-2da6-f65d-a2a1bdab4274/cover.jpg/1000x1000bb.jpg",
+      "filename": "genesis-owusu-redstar-wu-and-the-worldwide-scourge.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 367807
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "title": "GHETTO HIPSTER",
+      "matched_artist": "Thirteendegrees °",
+      "matched_title": "GHETTO HIPSTER",
+      "source": "https://music.apple.com/us/album/ghetto-hipster/6800961239",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/5c/5c/265c5c95-af96-6fcd-a654-2ca70fe9ffe4/26UM1IM03634.rgb.jpg/1000x1000bb.jpg",
+      "filename": "thirteendegrees-ghetto-hipster.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 262448
     }
   ]
 }

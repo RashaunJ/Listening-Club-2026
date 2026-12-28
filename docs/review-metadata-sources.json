@@ -789,6 +789,36 @@
       "reviewed_on": "2026-12-09",
       "date_source": "Filename suffix",
       "genre_source": "https://music.apple.com/us/album/spooky/311187779 (Indie Rock); review text (Shoegaze)"
+    },
+    {
+      "review": "Genesis Owusu_REDSTAR WU & THE WORLDWIDE SCOURGE_2026-12-28.md",
+      "artist": "Genesis Owusu",
+      "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "source": "https://music.apple.com/us/album/redstar-wu-the-worldwide-scourge/1887196431",
+      "catalog_genres": [
+        "Alternative"
+      ],
+      "genres": [
+        "Alternative"
+      ],
+      "reviewed_on": "2026-12-28",
+      "date_source": "Filename suffix",
+      "genre_source": "https://music.apple.com/us/album/redstar-wu-the-worldwide-scourge/1887196431"
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "album": "GHETTO HIPSTER",
+      "source": "https://music.apple.com/us/album/ghetto-hipster/6800961239",
+      "catalog_genres": [
+        "Hip-Hop/Rap"
+      ],
+      "genres": [
+        "Hip-Hop/Rap"
+      ],
+      "reviewed_on": "2026-12-28",
+      "date_source": "Filename suffix",
+      "genre_source": "https://music.apple.com/us/album/ghetto-hipster/6800961239"
     }
   ]
 }
