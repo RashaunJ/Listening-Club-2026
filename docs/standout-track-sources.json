@@ -1172,6 +1172,90 @@
       "channel": "4AD",
       "checked_on": "2026-11-20",
       "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official 4AD channel."
+    },
+    {
+      "review": "Genesis Owusu_REDSTAR WU & THE WORLDWIDE SCOURGE_2026-12-28.md",
+      "artist": "Genesis Owusu",
+      "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "track": "HELLSTAR",
+      "search_url": "https://www.youtube.com/results?search_query=Genesis%20Owusu%20HELLSTAR",
+      "url": "https://www.youtube.com/watch?v=INiG-JubUGU",
+      "video_title": "Genesis Owusu - HELLSTAR ft. Duckwrth (Official Audio)",
+      "channel": "Genesis Owusu",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official Genesis Owusu channel."
+    },
+    {
+      "review": "Genesis Owusu_REDSTAR WU & THE WORLDWIDE SCOURGE_2026-12-28.md",
+      "artist": "Genesis Owusu",
+      "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "track": "STAMPEDE",
+      "search_url": "https://www.youtube.com/results?search_query=Genesis%20Owusu%20STAMPEDE",
+      "url": "https://www.youtube.com/watch?v=69nnHQVl40g",
+      "video_title": "Genesis Owusu - STAMPEDE (Official Music Video)",
+      "channel": "Genesis Owusu",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official Genesis Owusu channel."
+    },
+    {
+      "review": "Genesis Owusu_REDSTAR WU & THE WORLDWIDE SCOURGE_2026-12-28.md",
+      "artist": "Genesis Owusu",
+      "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "track": "DEATH CULT ZOMBIE",
+      "search_url": "https://www.youtube.com/results?search_query=Genesis%20Owusu%20DEATH%20CULT%20ZOMBIE",
+      "url": "https://www.youtube.com/watch?v=vFT7fZA3ybw",
+      "video_title": "Genesis Owusu - DEATH CULT ZOMBIE (Official Video)",
+      "channel": "Genesis Owusu",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the title and official Genesis Owusu channel."
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "album": "GHETTO HIPSTER",
+      "track": "Pistolet",
+      "search_url": "https://www.youtube.com/results?search_query=Thirteendegrees%20Pistolet",
+      "url": "https://www.youtube.com/watch?v=HT84OUh0OUk",
+      "video_title": "PISTOLET",
+      "channel": "Thirteendegrees ° - Topic",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the track title and artist Topic channel."
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "album": "GHETTO HIPSTER",
+      "track": "RIDICULOUZ",
+      "search_url": "https://www.youtube.com/results?search_query=Thirteendegrees%20RIDICULOUZ",
+      "url": "https://www.youtube.com/watch?v=GscKeJgbycY",
+      "video_title": "RIDICULOUZ",
+      "channel": "Thirteendegrees ° - Topic",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the track title and artist Topic channel."
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "album": "GHETTO HIPSTER",
+      "track": "Poetry jamz",
+      "search_url": "https://www.youtube.com/results?search_query=Thirteendegrees%20Poetry%20jamz",
+      "url": "https://www.youtube.com/watch?v=d6Ai0A_J18w",
+      "video_title": "POETRY JAMZ",
+      "channel": "Thirteendegrees ° - Topic",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the track title and artist Topic channel."
+    },
+    {
+      "review": "Thirteendegrees_GHETTO HIPSTER_2026-12-28.md",
+      "artist": "Thirteendegrees",
+      "album": "GHETTO HIPSTER",
+      "track": "Jeune OG",
+      "search_url": "https://www.youtube.com/results?search_query=Thirteendegrees%20Jeune%20OG",
+      "url": "https://www.youtube.com/watch?v=8ByXvUuXOlo",
+      "video_title": "JEUNE OG",
+      "channel": "Thirteendegrees ° - Topic",
+      "checked_on": "2026-11-20",
+      "verification": "YouTube oEmbed returned HTTP 200 and confirmed the track title and artist Topic channel."
     }
   ]
 }
